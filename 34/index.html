@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Le Frenchy — Zones & tarifs de livraison</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="anonymous"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand" id="shopNameHeader">Ma boutique</div>
+      <nav class="menu">
+        <a href="#map">Carte</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#infos">Infos</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1 id="welcomeTitle">Titre par défaut</h1>
+      <p id="welcomeSubtitle">Sous-titre par défaut</p>
+
+      <div class="cp-checker">
+        <label for="cpInput">Entrez votre code postal pour voir les frais :</label>
+        <div class="cp-row">
+          <input id="cpInput" type="text" maxlength="5" inputmode="numeric" placeholder="ex : 34000">
+          <button id="cpCheckBtn" type="button">Calculer mes frais</button>
+        </div>
+        <div id="cpResult" class="cp-result"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="map-section">
+    <div class="container">
+      <div class="panel">
+        <div class="panel-header">
+          <h2 id="map">Carte des zones</h2>
+        </div>
+
+        <div id="mapCanvas" class="map"></div>
+
+        <div class="legend" id="legendBlock">
+          <!-- rempli dynamiquement -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tarifs">
+    <div class="container">
+      <div class="panel">
+        <h2 id="tarifsTitle">Tarifs détaillés</h2>
+        <div id="tarifsContent">
+          <!-- rempli dynamiquement -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="infos">
+    <div class="container">
+      <div class="panel">
+        <h2 id="infosTitle">Infos</h2>
+        <div id="infosContent">
+          <!-- rempli dynamiquement -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© <span id="year"></span> <span id="shopNameFooter">Ma boutique</span> </small>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
